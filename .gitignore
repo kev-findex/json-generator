@@ -1,0 +1,42 @@
+# Entorno virtual de Python
+venv/
+env/
+.venv/
+
+# Credenciales y configuración sensible
+settings.yaml
+credentials.json
+*.pem
+*.key
+
+# Archivos de AWS
+.aws/
+
+# Archivos generados
+*.zip
+download_links.txt
+
+# Directorios de salida
+*/
+!venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,20 @@
+# Archivo de ejemplo para ~/.aws/config
+#
+# Instrucciones:
+# 1. Copia este archivo: cp aws_config.example ~/.aws/config
+# 2. Edita ~/.aws/config y ajusta la región según necesites
+# 3. Protege el archivo: chmod 600 ~/.aws/config
+
+[default]
+region = us-east-1
+output = json
+
+# Regiones comunes de AWS:
+# - us-east-1 (Norte de Virginia) - Región por defecto
+# - us-west-2 (Oregon)
+# - us-west-1 (California)
+# - eu-west-1 (Irlanda)
+# - eu-central-1 (Frankfurt)
+# - ap-southeast-1 (Singapur)
+# - ap-northeast-1 (Tokio)
+# - sa-east-1 (São Paulo)
