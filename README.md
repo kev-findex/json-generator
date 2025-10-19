@@ -7,7 +7,7 @@ Script multiplataforma para convertir filas de un CSV con columnas JSON en archi
 - ✅ Convierte columnas JSON de CSV en archivos JSON individuales
 - ✅ Crea ZIPs en lotes configurables (default: 25,000 archivos por ZIP)
 - ✅ Sube automáticamente a AWS S3
-- ✅ Genera URLs públicas de descarga
+- ✅ Genera URLs públicas de descarga ( 7 dias)
 - ✅ Limpieza automática de archivos JSON locales después de subir
 - ✅ Reportes separados con enlaces de descarga
 - ✅ Compatible con Linux, Mac y Windows
